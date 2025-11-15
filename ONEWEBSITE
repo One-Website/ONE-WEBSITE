@@ -1,0 +1,21 @@
+One (1) - Website (react + Tailwind)
+· typescript
+// The React + Tailwind website for ONE (1) is ready.
+// To make a ready-to-upload ZIP, you can follow these steps:
+
+
+/*
+1. Copy all files from your React project (the code from the canvas) into a folder named 'one-website'.
+   - Make sure you have 'package.json', 'package-lock.json', 'public/' and 'src/' folders.
+2. Compress the entire 'one-website' folder into a ZIP file.
+   - On Windows: Right-click folder → Send to → Compressed (zipped) folder.
+   - On Mac: Right-click folder → Compress.
+3. Upload this ZIP to GitHub.
+   - Create a GitHub repository called 'one-website'.
+   - Drag and drop the ZIP contents (unzip first) into the repo.
+4. Go to Vercel (https://vercel.com) → New Project → Import GitHub repository.
+5. Click Deploy, and your website will be live.
+
+
+Now you have a ready-to-upload ZIP of ONE (1) website.
+*/
